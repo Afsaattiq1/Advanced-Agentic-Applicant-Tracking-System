@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Advanced Agentic Applicant Tracking System (ATS)
 
 > **Core Principle:** Retrieve broadly. Rank carefully. Explain with evidence. Keep consequential decisions with an authenticated human.
@@ -48,3 +49,7 @@ cd frontend && npm test && npm run build
 python scripts/gen_openapi.py
 python scripts/reset.py
 ```
+=======
+# Advanced-Agentic-Applicant-Tracking-System
+Indigo ATS is an offline-capable, agentic Applicant Tracking System built with React, FastAPI, and a 6-agent state machine. It combines hybrid retrieval (BM25, BGE-M3, RRF) and bounded cross-encoder reranking with decomposed scoring, page-level resume evidence, RBAC security, and human-only hiring approvals.
+>>>>>>> 82249393a3f1e0ccfddd00981445d55ff3596325
