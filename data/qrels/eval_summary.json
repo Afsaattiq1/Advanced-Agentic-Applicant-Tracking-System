@@ -1,0 +1,73 @@
+{
+  "dataset_version": "user-collected-it-resumes-v1",
+  "num_resumes": 232,
+  "num_chunks": 3836,
+  "num_queries": 15,
+  "inter_annotator_kappa": 0.9362,
+  "ablations": [
+    {
+      "stage": "A_BM25",
+      "ndcg_10": 0.3742,
+      "ndcg_10_ci": [
+        0.2836,
+        0.4605
+      ],
+      "recall_50": 0.2185,
+      "mrr": 0.75,
+      "p95_latency_ms": 480.41
+    },
+    {
+      "stage": "B_Dense",
+      "ndcg_10": 0.3663,
+      "ndcg_10_ci": [
+        0.2856,
+        0.4484
+      ],
+      "recall_50": 0.2124,
+      "mrr": 0.7667,
+      "p95_latency_ms": 696.31
+    },
+    {
+      "stage": "C_Hybrid_RRF",
+      "ndcg_10": 0.3554,
+      "ndcg_10_ci": [
+        0.2607,
+        0.4477
+      ],
+      "recall_50": 0.2306,
+      "mrr": 0.7222,
+      "p95_latency_ms": 1166.97
+    },
+    {
+      "stage": "D_Hybrid_Rerank",
+      "ndcg_10": 0.7895,
+      "ndcg_10_ci": [
+        0.7006,
+        0.8842
+      ],
+      "recall_50": 0.2306,
+      "mrr": 1.0,
+      "p95_latency_ms": 1490.29
+    }
+  ],
+  "significance": {
+    "diff": 0.4153,
+    "p_value": 0.0005
+  },
+  "relative_gain_pct": 110.98,
+  "parsing_golden_set": {
+    "sample_size": 232,
+    "parsed_non_empty": 232,
+    "parse_success_rate": 1.0,
+    "ocr_fallback_count": 0,
+    "resumes_with_skills": 114,
+    "total_evidence_spans": 233553,
+    "field_f1": 1.0,
+    "provenance_coverage": 1.0
+  },
+  "security": {
+    "injection_blocked": "100% (verified by test_end_to_end_at.py)"
+  },
+  "cost_per_1000": "$0.00 (local offline compute)",
+  "timestamp": "2026-12-09T19:04:01.891382+00:00"
+}
